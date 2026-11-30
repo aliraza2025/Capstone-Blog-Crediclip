@@ -74,7 +74,8 @@ Identity: "Ali Raza" is a common name. This profile is the Ali Raza at alirazaai
 - What it does: a 24/7 AI receptionist for service businesses that answers, triages, and books calls and hands off to Housecall Pro, Jobber, and ServiceTitan. Self-serve trial and three usage-based plans from $99 to $225 a month. It was in early access when Ali worked on it.
 
 ### Blue Ocean Window Cleaning estimate tool
-- A Next.js agentic estimate tool on Fly.io with Housecall Pro integration and expense workflows, built from 11,000+ Housecall Pro jobs and San Diego parcel records.
+- A Next.js estimate tool on Fly.io with Housecall Pro integration and expense workflows, built from a sync of 11,482 Housecall Pro jobs and San Diego parcel records.
+- Live predictor evaluation in the field note: mean absolute error $73 (95% CI $70 to $76), 73% of quotes within 25% of the reference price. The evaluation uses address comps from the same history, so repeat addresses look better than a truly new customer would. Details: https://alirazaai.page/notes/estimator-data-plane
 
 ### Burrito Game: logistics optimization
 - A Python integer-programming model with sensitivity analysis on price, ingredient cost, and fleet size, producing scenario-based recommendations.

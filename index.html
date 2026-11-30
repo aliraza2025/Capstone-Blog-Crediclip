@@ -1147,6 +1147,44 @@
       font-size: 0.82rem;
     }
 
+    .case-metrics {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 0.55rem;
+      margin: 0.15rem 0 0.95rem;
+      padding: 0.75rem 0.8rem;
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      background: rgba(255,255,255,.03);
+    }
+    .case-metric {
+      min-width: 0;
+      text-align: center;
+    }
+    .case-metric-value {
+      display: block;
+      font-size: 1.05rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      color: var(--text-strong);
+      line-height: 1.15;
+    }
+    .case-metric-label {
+      display: block;
+      margin-top: 0.28rem;
+      font-size: 0.62rem;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--muted);
+      line-height: 1.35;
+    }
+    @media (max-width: 560px) {
+      .case-metrics { gap: 0.4rem; padding: 0.65rem 0.55rem; }
+      .case-metric-value { font-size: 0.95rem; }
+      .case-metric-label { font-size: 0.58rem; }
+    }
+
     /* ─── Presentations group (Work section) ─────────────────────── */
     .deck-group { margin-top: 4rem; scroll-margin-top: 90px; }
     .deck-card { display: flex; flex-direction: column; }
@@ -1969,9 +2007,23 @@
               <p class="case-block-label">Problem</p>
               <p>Blue Ocean runs jobs, scheduling, and invoicing in HouseCall Pro, but quoting and personal-spend reimbursements needed custom workflows HCP doesn’t capture automatically.</p>
             </div>
+            <div class="case-metrics" aria-label="Estimate tool results from the field note">
+              <div class="case-metric">
+                <span class="case-metric-value">11,482</span>
+                <span class="case-metric-label">HCP jobs synced</span>
+              </div>
+              <div class="case-metric">
+                <span class="case-metric-value">$73</span>
+                <span class="case-metric-label">Mean abs. error</span>
+              </div>
+              <div class="case-metric">
+                <span class="case-metric-value">73%</span>
+                <span class="case-metric-label">Within 25%</span>
+              </div>
+            </div>
             <div class="case-block">
               <p class="case-block-label">Result</p>
-              <p>As Business Operations Intern, gathered requirements from the owner and staff, then shipped a Next.js agentic estimate tool on Fly.io with HouseCall Pro integration and HCP-aligned expense workflows. A staffing model I built identified ~$3,400/month in potential slow-season savings.</p>
+              <p>As Business Operations Intern, gathered requirements from the owner and staff, then shipped a Next.js estimate tool on Fly.io from 11,482 HouseCall Pro jobs. The live predictor’s mean absolute error was $73, with 73% of quotes within 25% of the reference price. A staffing model I built also identified ~$3,400/month in potential slow-season savings.</p>
             </div>
             <div class="case-actions">
               <a href="notes/estimator-data-plane" class="case-btn case-btn-primary" aria-label="Data Plane Notes: Blue Ocean estimator">
